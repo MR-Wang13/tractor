@@ -1,0 +1,20 @@
+{
+  "name": "tractor-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript 全栈升级/拖拉机游戏",
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:server": "pnpm --filter server dev",
+    "dev": "pnpm run dev:server & pnpm run dev:web",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test"
+  },
+  "keywords": ["tractor", "card-game", "websocket"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18",
+    "pnpm": ">=8"
+  }
+}

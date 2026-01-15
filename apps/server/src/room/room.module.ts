@@ -1,0 +1,13 @@
+/**
+ * Room 模块
+ */
+
+import { Module } from '@nestjs/common';
+import { RoomService } from './room.service';
+import { RoomGateway } from './room.gateway';
+
+@Module({
+  providers: [RoomService, RoomGateway],
+  exports: [RoomService],
+})
+export class RoomModule {}

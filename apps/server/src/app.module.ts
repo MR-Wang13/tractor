@@ -1,0 +1,11 @@
+/**
+ * 应用主模块
+ */
+
+import { Module } from '@nestjs/common';
+import { RoomModule } from './room/room.module';
+
+@Module({
+  imports: [RoomModule],
+})
+export class AppModule {}
